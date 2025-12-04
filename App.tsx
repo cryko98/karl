@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import Story from './components/Story';
 import Gallery from './components/Gallery';
 import Footer from './components/Footer';
+import Community from './components/Community';
 
 function App() {
   return (
@@ -29,6 +30,7 @@ function App() {
           </div>
         </div>
 
+        <Community />
         <Story />
         <Gallery />
       </main>
