@@ -33,7 +33,7 @@ const Navbar: React.FC = () => {
                 href="#ca"
                 className="bg-solana-purple hover:bg-purple-700 text-white px-4 py-2 rounded-full font-bold transition-all transform hover:scale-105"
               >
-                BUY $WALK
+                BUY $KARL
               </a>
             </div>
           </div>

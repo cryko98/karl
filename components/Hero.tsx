@@ -42,15 +42,15 @@ const Hero: React.FC = () => {
           <span className="text-sm font-medium tracking-wide uppercase text-gray-300">Live Status: Somewhere in Europe</span>
         </div>
 
-        <h1 className="text-5xl md:text-9xl font-black font-display mb-6 leading-tight tracking-tight">
-          THE LONGEST <br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-gray-100 via-gray-400 to-gray-100">WALK</span>
+        <h1 className="text-4xl md:text-7xl font-black font-display mb-6 leading-tight tracking-tight uppercase">
+          27 Years <br />
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-gray-100 via-gray-400 to-gray-100">Around the World</span>
         </h1>
 
         <p className="mt-6 text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto mb-10 font-light leading-relaxed">
           <span className="text-solana-green font-bold">36,000 Miles.</span> 
           <span className="mx-2">•</span>
-          <span className="text-solana-purple font-bold">28 Years.</span>
+          <span className="text-solana-purple font-bold">27 Years.</span>
           <span className="mx-2">•</span>
           <span className="text-white font-bold">1 Man.</span>
           <br />
@@ -71,7 +71,7 @@ const Hero: React.FC = () => {
             </button>
           </div>
           <button className="w-full md:w-auto px-8 py-4 bg-white text-black font-black text-lg rounded-xl transition-all transform hover:scale-105 hover:bg-gray-200 flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(255,255,255,0.3)]">
-            BUY $WALK <ArrowRight size={24} />
+            BUY $KARL <ArrowRight size={24} />
           </button>
         </div>
 

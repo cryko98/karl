@@ -14,7 +14,7 @@ const testimonials = [
     name: "Solana Maxi",
     handle: "@sol_gains",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Aneka",
-    content: "$WALK isn't just a coin, it's a lifestyle. If Karl can walk 36k miles, I can hodl through any dip. The Caspian swim was legendary. 💎🙌",
+    content: "$KARL isn't just a coin, it's a lifestyle. If Karl can walk 36k miles, I can hodl through any dip. The Caspian swim was legendary. 💎🙌",
     likes: "1.8k",
     time: "5h"
   },
@@ -22,7 +22,7 @@ const testimonials = [
     name: "Nomad Life",
     handle: "@world_traveler",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Jack",
-    content: "The commitment to no transport is insane. Swimming the Caspian Sea dragging a raft? Bullish on human endurance. Bullish on $WALK.",
+    content: "The commitment to no transport is insane. Swimming the Caspian Sea dragging a raft? Bullish on human endurance. Bullish on $KARL.",
     likes: "3.5k",
     time: "1d"
   }

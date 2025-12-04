@@ -42,7 +42,7 @@ const Story: React.FC = () => {
       year: "2025 - 2026",
       title: "The Final Leg",
       location: "Europe to Hull, UK",
-      desc: "Now in his late 50s, Karl is finally in Europe. He is closing in on home. If everything goes to plan, he will walk into his hometown of Hull in 2026, completing a 28-year continuous journey around the globe. The first person to circumnavigate the world entirely on foot.",
+      desc: "Now in his late 50s, Karl is finally in Europe. He is closing in on home. If everything goes to plan, he will walk into his hometown of Hull in 2026, completing a 27-year continuous journey around the globe. The first person to circumnavigate the world entirely on foot.",
       icon: <Flag className="text-solana-purple" size={28} />
     }
   ];
@@ -62,7 +62,7 @@ const Story: React.FC = () => {
           </h2>
           <p className="text-xl md:text-2xl text-gray-400 leading-relaxed">
             From the tip of South America to a swim across the Caspian Sea. <br/>
-            <span className="text-white font-bold">36,000 miles. 28 years. 0 Motors.</span>
+            <span className="text-white font-bold">36,000 miles. 27 years. 0 Motors.</span>
           </p>
         </div>
 
