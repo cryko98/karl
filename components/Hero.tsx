@@ -24,6 +24,19 @@ const Hero: React.FC = () => {
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        
+        {/* Circular Profile Image */}
+        <div className="mb-8 flex justify-center">
+            <div className="relative">
+                <div className="absolute inset-0 rounded-full bg-solana-green blur-lg opacity-50"></div>
+                <img 
+                    src="https://img.etimg.com/thumb/width-1200,height-1200,imgsize-53970,resizemode-75,msid-121914274/magazines/panache/who-is-karl-bushby-meet-the-man-walking-around-the-world-for-27-years-without-taking-a-ride.jpg" 
+                    alt="Karl Bushby" 
+                    className="w-40 h-40 md:w-48 md:h-48 rounded-full border-4 border-solana-green object-cover relative z-10 shadow-2xl"
+                />
+            </div>
+        </div>
+
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 mb-8 animate-fade-in-up hover:bg-white/20 transition-colors cursor-pointer">
           <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
           <span className="text-sm font-medium tracking-wide uppercase text-gray-300">Live Status: Somewhere in Europe</span>

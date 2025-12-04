@@ -34,7 +34,7 @@ const Footer: React.FC = () => {
         </div>
         
         <div className="mt-8 pt-8 border-t border-white/5 text-center text-gray-600 text-sm">
-          <p>© 2024 Karl Bushby Fan Token. All Rights Reserved.</p>
+          <p>© 2025 Karl Bushby Fan Token. All Rights Reserved.</p>
         </div>
       </div>
     </footer>
