@@ -3,7 +3,7 @@ import { Copy, Check, MapPin, ArrowRight } from 'lucide-react';
 
 const Hero: React.FC = () => {
   const [copied, setCopied] = useState(false);
-  const ca = "xxxxxxxxxxxxxxxxxxxxxxxxxx";
+  const ca = "ESYkPaTgK6HJyJMSDBnYs2gWN2g5M7yvRt23vAaPpump";
 
   const handleCopy = () => {
     navigator.clipboard.writeText(ca);
